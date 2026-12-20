@@ -4,7 +4,7 @@ Pixel Studio is a browser-based pixel art editor built with plain HTML, CSS and 
 
 ## Live Demo
 
-![Pixel Studio live demo](images/pixel_live_demo.png)
+![Pixel Studio live demo](pixel_live_demo.png)
 
 ## Features
 
