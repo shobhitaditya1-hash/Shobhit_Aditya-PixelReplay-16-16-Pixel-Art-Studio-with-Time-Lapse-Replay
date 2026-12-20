@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div>
+          <h1>Pixel Studio</h1>
+          <p>16x16 grid - drag to paint - Ctrl+Z / Ctrl+Y for undo and redo - P / E / F to switch tools</p>
+        </div>
+        <span id="status"></span>
+      </div>
+
+      <div class="layout">
+        <div class="panel canvas-panel">
+          <div id="grid" class="grid"></div>
+        </div>
+
+        <div class="panel side">
+          <div class="group">
+            <h2>Tools</h2>
+            <div class="row">
+              <button id="btn-paint" class="btn tool-btn">Paint</button>
+              <button id="btn-erase" class="btn tool-btn">Eraser</button>
+              <button id="btn-fill" class="btn tool-btn">Bucket</button>
+            </div>
+          </div>
+
+          <div class="group">
+            <h2>Palette</h2>
+            <div id="palette" class="swatches"></div>
+            <label class="custom">
+              Custom
+              <input type="color" id="custom-color" value="#3a86ff" />
+            </label>
+          </div>
+
+          <div class="group">
+            <h2>History</h2>
+            <div class="row">
+              <button id="btn-undo" class="btn grow">Undo</button>
+              <button id="btn-redo" class="btn grow">Redo</button>
+            </div>
+          </div>
+
+          <div class="group">
+            <h2>Time-lapse replay</h2>
+            <button id="btn-replay" class="btn wide">Replay</button>
+            <div class="row">
+              <button id="btn-speed-1" class="btn grow speed-btn">1x</button>
+              <button id="btn-speed-2" class="btn grow speed-btn">2x</button>
+              <button id="btn-speed-4" class="btn grow speed-btn">4x</button>
+            </div>
+          </div>
+
+          <div class="group">
+            <h2>Board</h2>
+            <div class="row">
+              <button id="btn-clear" class="btn grow">Clear Board</button>
+              <button id="btn-export" class="btn grow">Export PNG</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
